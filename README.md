@@ -14,6 +14,8 @@ An entry for the make.fun "One-Line Recipe for the Perfect Pancakes" bounty.
 - `main.py` — writes the recipe to `/output/entry.txt`, asserting it is non-blank, one line, and at most 200 characters.
 - `LICENSE` — MIT.
 
+The trick in one breath: brown the butter for flavour, keep the pancake itself golden, and stop mixing while about ten lumps remain.
+
 ## Run it
 
 ```sh
